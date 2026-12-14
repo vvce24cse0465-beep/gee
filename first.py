@@ -1,1 +1,1 @@
-print("pavan")
+print("1 pavan")
